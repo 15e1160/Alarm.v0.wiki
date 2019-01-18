@@ -23,7 +23,7 @@ Audacity
 
 ・1月完成？
 
-# メモ書き
+## メモ書き
 
 *AndroidStudioからGitHubにコミットする方法
 
