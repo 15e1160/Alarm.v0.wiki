@@ -23,3 +23,12 @@ Audacity
 
 ・1月完成？
 
+# メモ書き
+
+*AndroidStudioからGitHubにコミットする方法
+
+・VCS→commit→変更した項目をコメントで残す→VCS→Git→Push
+
+*レポジトリーが更新されて自分のAndroidStudioの環境に反映する方法
+
+・Pullで行けた気がする
